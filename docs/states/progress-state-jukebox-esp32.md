@@ -1,6 +1,6 @@
 # State Tracker: Jukebox ESP32 (Network Audio Reboot)
 - **Problem Category:** Hardware / Electronics / Embedded C++
-- **Created / Last Updated:** 15-11-2026 05:54:09
+- **Created / Last Updated:** 03-12-2026 18:10:25
 - **Related Links:** [[progress-state#Module 3: ESP32 + I2S Network Jukebox (M11 as Audio Host)]] | [[inventory-bom#Audio & Inputs]] | [[progress-state-m11-homelab]]
 
 ## 1. What Happened / Context
@@ -13,7 +13,7 @@
 ## 2. Tracker
 - **Supposed to do:** Build a network-attached jukebox: the ESP32 pulls audio from the M11 over Wi-Fi, decodes it to I2S for the DAC, and renders album art on the ST7789V, driven by the rotary encoder and buttons.
 - **What we actually did:** Locked the new architecture (M11 = storage + audio host, no SD card on the jukebox), selected the I2S DAC and ST7789V display, and fixed the 16 cm cube enclosure spec.
-- **Currently doing:** On hold until the I2S DAC and the ST7789V display arrive; no meaningful wiring can start without them.
+- **Currently doing:** On hold — the I2S DAC and the ST7789V display are not ordered yet; no meaningful wiring can start without them.
 - **Left to do:** 
   1. Confirm which DAC board actually arrives (PCM5102A vs UDA1334A) and wire I2S: `BCK`/`LRCK`/`DIN` + `3V3`/`GND`, with DAC line-out into the TRRS 3.5mm breakout.
   2. Bring up the ST7789V over SPI (`CS`/`DC`/`RST`/`BLK`) and draw one static album-art bitmap before integrating anything.
@@ -24,5 +24,5 @@
 ## 3. Unexpected Roadblocks & Fixes Employed
 - **Unexpected:** The "one card for everything" plan was physically impossible — the DFPlayer Mini is a local-SD-only decoder, so sharing the single 64GB card would have meant unplugging it from the M11 for every jukebox session.
 - **Fix:** Deprecated the DFPlayer for playback and pivoted to an I2S DAC fed by the ESP32, with the M11 streaming the library over Wi-Fi.
-- **Unexpected:** Web UI instability and RC522 unsoldered pin drop (3.10V–3.53V)[cite: 3].
-- **Fix:** Benched the RC522[cite: 3] and wiped the buggy Web UI to rebuild modularly.
+- **Unexpected:** Web UI instability and RC522 unsoldered pin drop (3.10V–3.53V).
+- **Fix:** Benched the RC522 and wiped the buggy Web UI to rebuild modularly.

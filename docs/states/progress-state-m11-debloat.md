@@ -5,7 +5,7 @@
 
 ## 1. What Happened / Context
 - The factory reset (needed for the bootloader unlock) restored all Samsung/Google bloat, so the round-1 list in [[setup-log]] had to be redone. Everything below was removed over ADB with `pm uninstall -k --user 0` (reversible with `adb shell cmd package install-existing <pkg>`), after the list was shown and approved.
-- Package count on the M11 (SM-M115F, serial `R9ZN603V3GF`): **325 -> 166**.
+- Package count on the M11 (SM-M115F, serial `[serial redacted]`): **325 -> 166**.
 - Hard locks respected: Samsung Settings, device drivers (Qualcomm/QTI/fingerprint/providers), Magisk, Termux, CX File Explorer, Firefox, Gboard, Knox/MDM bits, telephony core.
 - The temporary `debloat-round2.ps1` was deleted once the run was done. The removed packages are logged below instead.
 

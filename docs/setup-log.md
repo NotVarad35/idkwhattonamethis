@@ -1,4 +1,5 @@
 # Samsung Galaxy M11 — Setup Log
+Historical snapshot from before the root and wipe; see progress-state-m11-debloat.md and progress-state-m11-homelab.md for current state.
 - **Last Updated:** 06-11-2026 06:46:33
 - **Related Links:** [[progress-state-m11-homelab]] | [[inventory-bom#Compute & Devices]]
 

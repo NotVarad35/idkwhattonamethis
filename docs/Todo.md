@@ -1,5 +1,5 @@
 # Master To-Do List (`idkwhattonamethis`)
-- **Last Updated:** 15-11-2026 05:54:09
+- **Last Updated:** 03-12-2026 18:10:25
 - **Related:** [[progress-state]] | [[inventory-bom]]
 
 ---
@@ -10,13 +10,17 @@
 - [ ] **M11 Storage & Cron Automation:** Check post-debloat free internal storage (`df -h /data`) to update [[inventory-bom#Compute & Devices]] and set up Termux `crond` scripts.
 
 ## 2. On Hold / Blocked (Pending Hardware Parts)
-- [ ] **ESP32 Jukebox Breadboard ([[states/progress-state-jukebox-esp32]]):** Not ready — paused while waiting for the I2S DAC and ST7789V display to arrive before rebuilding the bare-minimum audio circuit.
+- [ ] **ESP32 Jukebox Breadboard ([[states/progress-state-jukebox-esp32]]):** Not ready — the I2S DAC and ST7789V display are not ordered yet, so the bare-minimum audio circuit rebuild is paused.
 - [ ] **Jukebox Enclosure:** Blocked until breadboard hardware is finalized (target: 16 cm x 16 cm x 16 cm cube, 1 px = 1 cm).
 - [ ] **NFC Wall Posters ([[progress-state#Module 4: NFC Album Wall Posters]]):** Waiting on physical album posters to mount NTAG213 stickers.
 
 ## 3. Backlog (Future)
 - [ ] **NFC Poster Automation:** Connect phone NFC tag scans to M11 Navidrome playback via webhook/intent.
 - [ ] **Automated Wallpaper Cycler for Samsung M11:** Termux:API + cron job that rotates the wallpaper hourly (full steps in §4 below).
+- [ ] **Lossless FLAC Playback Upgrade:** Move the M11/Navidrome pipeline to full lossless FLAC playback.
+- [ ] **More Services on the M11:** Expand the 2.4GHz homelab with additional services.
+- [ ] **Wall-Mounted Stats Display:** Build a wall-mounted stats display for the M11 homelab.
+- [ ] **Dashboard Project (separate repo):** Landscape dashboard for the M11; lives in its own repo, details to follow.
 
 ---
 
